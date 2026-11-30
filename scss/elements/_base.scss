@@ -1,0 +1,17 @@
+body {
+  min-block-size: 100vh;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+button {
+  color: inherit;
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+}

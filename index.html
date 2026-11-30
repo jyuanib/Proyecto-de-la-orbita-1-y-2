@@ -4,25 +4,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="color-scheme" content="light dark">
-    <meta name="description" content="Reserva una pista del polideportivo en menos de un minuto.">
-    <title>libreryPorts</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <meta name="color-scheme" content="light">
+    <meta name="description" content="Organiza y descubre los libros de tu biblioteca personal con libreryPorts.">
+    <title>LibreryPorts</title>
+    <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
 
-    <header>
-        <a href="#" class="logo" aria-label="Inicio"></a>
-        <nav aria-label="Acciones principales">
-            <button type="button" aria-label="Buscar libros">
+    <header class="c-cabecera o-cluster">
+        <a href="#" class="c-cabecera__logo" aria-label="Inicio"></a>
+        <nav class="c-cabecera__acciones o-cluster" aria-label="Acciones principales">
+            <button class="c-cabecera__accion" type="button" aria-label="Buscar libros">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     aria-hidden="true">
                     <circle cx="11" cy="11" r="8"></circle>
                     <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                 </svg>
             </button>
-            <button type="button" aria-label="Abrir menú">
+            <button class="c-cabecera__accion" type="button" aria-label="Abrir menú">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     aria-hidden="true">
                     <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -30,7 +30,7 @@
                     <line x1="3" y1="18" x2="21" y2="18"></line>
                 </svg>
             </button>
-            <button type="button" aria-label="Ver carrito">
+            <button class="c-cabecera__accion" type="button" aria-label="Ver carrito">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     aria-hidden="true">
                     <circle cx="9" cy="21" r="1"></circle>
@@ -41,28 +41,29 @@
         </nav>
     </header>
 
-    <main>
-        <img src="estanteria.jpg" alt="Estantería con el total de libros" class="banner">
+    <main class="o-stack">
+        <h1 class="u-visually-hidden">Categorías de libros</h1>
+        <img src="img/estantería.png" alt="Estantería con el total de libros" class="c-banner">
 
-        <section class="categorias" aria-label="Categorías de libros">
-            <article class="tarjeta">
-                <img src="libro.jpg" alt="">
-                <a href="#en-prestamo" class="btn-categoria">En préstamo</a>
+        <section class="c-categorias" aria-label="Categorías de libros">
+            <article class="c-tarjeta o-stack">
+                <img class="c-tarjeta__imagen" src="img/Nacidos_de_la_bruma_1.webp" alt="Nacidos de la bruma 1">
+                <a href="#en-prestamo" class="c-btn-categoria">En préstamo</a>
             </article>
 
-            <article class="tarjeta">
-                <img src="libro.jpg" alt="">
-                <a href="#deseados" class="btn-categoria">Deseados</a>
+            <article class="c-tarjeta o-stack">
+                <img class="c-tarjeta__imagen" src="img/Nacidos_de_la_bruma_2.webp" alt="Nacidos de la bruma 2">
+                <a href="#deseados" class="c-btn-categoria">Deseados</a>
             </article>
 
-            <article class="tarjeta">
-                <img src="libro.jpg" alt="">
-                <a href="#en-posesion" class="btn-categoria">En posesión</a>
+            <article class="c-tarjeta o-stack">
+                <img class="c-tarjeta__imagen" src="img/nacidos_de_la_bruma_3.webp" alt="Nacidos de la bruma 3">
+                <a href="#en-posesion" class="c-btn-categoria">En posesión</a>
             </article>
 
-            <article class="tarjeta">
-                <img src="libro.jpg" alt="">
-                <a href="#prestados" class="btn-categoria">Prestados</a>
+            <article class="c-tarjeta o-stack">
+                <img class="c-tarjeta__imagen" src="img/Nacidos_de_la_bruma_4.webp" alt="Nacidos de la bruma 4">
+                <a href="#prestados" class="c-btn-categoria">Prestados</a>
             </article>
         </section>
     </main>
