@@ -1,3 +1,13 @@
+.c-enlace-portada {
+  display: block;
+  min-inline-size: 0;
+}
+
+.c-enlace-portada:focus-visible {
+  outline: 0.2rem solid var(--color-focus);
+  outline-offset: 0.2rem;
+}
+
 .c-tarjeta {
   gap: var(--space-2);
   min-inline-size: 0;
